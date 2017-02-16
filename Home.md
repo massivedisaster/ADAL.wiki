@@ -8,4 +8,5 @@ The project is organization and its features will be described here.
 **[[adapter]]**  
 **[[fragment]]**  
 **[[network]]**  
-**[[util]]**  
+**[[util]]**
+**[[manager]]**  
