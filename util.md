@@ -2,7 +2,7 @@
 |:---|
 
 
-## ApplicationStateManager
+## [[ApplicationStateManager]]
 
 example of usage:
 
