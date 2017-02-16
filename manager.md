@@ -1,6 +1,6 @@
-* [[ApplicationStateManager]]
- Android library that simplifies the process of tracking when a app are in foreground or background.
+* [[ApplicationStateManager]]   
+Android library that simplifies the process of tracking when a app are in foreground or background.
 
-* [[PermissionsManager]]
+* [[PermissionsManager]]    
  Android class that simplifies the process of requesting permissions at runtime.
 
