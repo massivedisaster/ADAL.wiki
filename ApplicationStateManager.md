@@ -1,4 +1,6 @@
-## ApplicationStateManager
+|[[utils]]|
+|:---|
+
 
 example of usage:
 
