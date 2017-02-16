@@ -1,4 +1,4 @@
 [[ApplicationStateManager]]
 
-[[PermissionsStateManager]]
+[[PermissionsManager]]
 
