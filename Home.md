@@ -5,8 +5,8 @@ The project is organization and its features will be described here.
 # Project structure
 
 * **[[account]]**  
-**[[adapter]]**  
-**[[fragment]]**  
-**[[network]]**  
-**[[util]]**
-**[[manager]]**  
+* **[[adapter]]**  
+* **[[fragment]]**  
+* **[[network]]**  
+* **[[util]]**
+* **[[manager]]**  
