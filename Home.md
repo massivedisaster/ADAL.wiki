@@ -4,6 +4,7 @@ The project is organization and its features will be described here.
 
 # Project structure
 
+* **[[location]]** 
 * **[[account]]**  
 * **[[adapter]]**  
 * **[[fragment]]**  
