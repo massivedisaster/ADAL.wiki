@@ -8,3 +8,4 @@ dependencies {
 ```
 ### Class's
 * **[[LocationManager]]** 
+* **[[LocationUtils]]** 
