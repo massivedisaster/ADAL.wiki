@@ -1,4 +1,4 @@
-###How to Use
+### How to Use
 
 Add the dependency in the form to your build.gradle:
 ```groovy
