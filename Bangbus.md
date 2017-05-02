@@ -12,7 +12,7 @@ dependencies {
 ```
 
 In code, the subscriber:
-```
+```java
 public static final String BANG_A = "BANG_A";
 
 @Override
@@ -36,7 +36,7 @@ public void onDestroy() {
 
 In code, the publisher:
 
-```
+```java
 @Override
 public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {
     super.onViewCreated(view, savedInstanceState);
