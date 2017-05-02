@@ -6,6 +6,7 @@ The project is organization and its features will be described here.
 
 * **[[location]]** 
 * **[[account]]**  
+* **[[bus]]**  
 * **[[adapter]]**  
 * **[[fragment]]**  
 * **[[network]]**  
