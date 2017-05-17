@@ -1,6 +1,6 @@
-Android Development Accelaration Library Edit should help and accelerate the development of and Android Application.
+Android Development Acceleration Library Edit should help and accelerate the development of and Android Application.
 
-The project is organization and its features will be described here.
+The project organization and its features will be described here.
 
 # Project structure
 
@@ -12,6 +12,10 @@ The project is organization and its features will be described here.
 * **[[network]]**  
 * **[[util]]**
 * **[[manager]]**  
+
+# Configuring file header
+
+You must **[[Configure file header]]** file header in Android Studio to make new files automatically have the header file.
 
 # Deploy & Distribution
 
