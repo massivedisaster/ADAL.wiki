@@ -1,3 +1,6 @@
+|[[Home]]|
+|:---|
+
 # Project structure
 
 * **[[location]]** 
