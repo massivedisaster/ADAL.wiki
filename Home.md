@@ -2,7 +2,5 @@ Android Development Acceleration Library should help and accelerate the developm
 
 * **[[Deploy & Distribution]]** 
 * **[[Adding a new Module]]**
-* **[[Configure file header]]**
-
 
 
