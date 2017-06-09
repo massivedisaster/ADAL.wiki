@@ -10,4 +10,4 @@ To deploy and distribute the artifacts in jcenter you need to do the follow step
 * 1º Edit `configuration.json` and increment `version` add user credentials.
 * 2º Run `java -jar BintrayDeployAutomator.jar`
 
-NOTE: For new added modules you must login in bintray site and add o modulo ao jCenter manually.
+NOTE: For new added modules you must login in bintray site and add the module to jCenter manually.
