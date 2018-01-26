@@ -1,6 +1,6 @@
 Android Development Acceleration Library should help and accelerate the development of an Android Application.
 
-* **[[Deploy & Distribution]]** 
+* **[[Deploy and Distribution]]** 
 * **[[Adding a new Module]]**
 
 
